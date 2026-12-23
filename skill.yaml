@@ -1,0 +1,8 @@
+name: "sound_design"
+title: "音效设计"
+version: "0.1.0"
+description: "触发词「帮我设计音效」。音效设计标准工作流：给画面配上对的声音：先列声音清单，再逐个找/做/调，最后混到一起。"
+trigger: "帮我设计音效"
+category: "Audio and music"
+language: "zh-CN"
+include_in_prompt: true
